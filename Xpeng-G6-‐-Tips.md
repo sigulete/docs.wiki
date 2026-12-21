@@ -1,6 +1,6 @@
 ### Soft reset the infotainment system
 Press and hold the left/down button & the right/down button from the steering wheel
-      
+
 ### Hard reset the infotainment system
 Disconnect the negative end of the 12V battery for a few minutes
       
